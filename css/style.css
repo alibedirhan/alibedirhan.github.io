@@ -689,6 +689,23 @@ section + section { border-top: 1px solid var(--border); }
   line-height: 1.6;
   color: var(--text-soft);
 }
+.tl-desc strong { color: var(--text); font-weight: 500; }
+.tl-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+.tl-links a {
+  color: var(--amber);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+  overflow-wrap: anywhere;
+}
+.tl-links a:hover,
+.tl-links a:focus-visible { border-bottom-style: solid; }
 
 /* --- BECERİLER (terminal ls stili) ------------------------------------- */
 .skills-box {
